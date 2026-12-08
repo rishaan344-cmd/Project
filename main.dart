@@ -1,5 +1,5 @@
+import 'package:example/login.dart';
 import 'package:flutter/material.dart';
-import 'package:practice/login.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,6 +11,6 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Login(), debugShowCheckedModeBanner: false);
+    return MaterialApp(debugShowCheckedModeBanner: false, home: Login());
   }
 }
